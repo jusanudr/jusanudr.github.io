@@ -220,7 +220,7 @@ const VIDEOS = ["sentinel-tg1", "sentinel-sr6", "sentinel-sk9", "excavator", "fo
 // Buy buttons show only for the categories in SELLING; the rest say "Coming soon".
 // Make a category's products Visible in Payhip first, then add it here.
 // Categories: "bundles", "robots", "machines", "farm", "plants".
-const SELLING = ["plants"];
+const SELLING = ["plants", "robots", "farm"];
 const PAYHIP = {
   "sentinel-tg1": "https://payhip.com/b/FMHXb",
   "sentinel-sr6": "https://payhip.com/b/Jh9ml",
