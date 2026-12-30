@@ -27,7 +27,9 @@ const PLANT_PRICE = 14.99; // single plants with 3 growth stages
 
 // ---- Sale: every price is cut by "percent" until the end of the "ends" day. ----
 // To stop it early set percent to 0. Remember to set the same discount in Gumroad/Payhip.
-const SALE = { name: "New Year sale", percent: 30, ends: "2027-01-07" };
+// skip: products not in the Payhip sale (Payhip's sale does not cover bundles; the Sentinel pack's
+// Payhip price is set to its sale price by hand until the sale ends, then back to 99.00).
+const SALE = { name: "New Year sale", percent: 30, ends: "2027-01-07", skip: ["fleet-pack", "farm-pack"] };
 
 const CATEGORIES = {
   bundles: "Bundles",
@@ -220,7 +222,7 @@ const VIDEOS = ["sentinel-tg1", "sentinel-sr6", "sentinel-sk9", "excavator", "fo
 // Buy buttons show only for the categories in SELLING; the rest say "Coming soon".
 // Make a category's products Visible in Payhip first, then add it here.
 // Categories: "bundles", "robots", "machines", "farm", "plants".
-const SELLING = ["plants", "robots", "farm", "machines"];
+const SELLING = ["plants", "robots", "farm", "machines", "bundles"];
 const PAYHIP = {
   "sentinel-tg1": "https://payhip.com/b/FMHXb",
   "sentinel-sr6": "https://payhip.com/b/Jh9ml",
@@ -255,6 +257,9 @@ const PAYHIP = {
   "asphalt-paver": "https://payhip.com/b/xYaWh",
   "cold-planer": "https://payhip.com/b/JT8ex",
   "forklift": "https://payhip.com/b/9J7nZ",
+  "sentinel-pack": "https://payhip.com/b/9buP2",
+  "fleet-pack": "https://payhip.com/b/5tBP9",
+  "farm-pack": "https://payhip.com/b/D9xpG",
   "lettuce-plant": "https://payhip.com/b/4ypMm",
   "kale-plant": "https://payhip.com/b/gR6mF",
   "basil-plant": "https://payhip.com/b/iCxa9",

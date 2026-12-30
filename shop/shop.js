@@ -11,20 +11,24 @@ function saleOn() {
   return SALE.percent > 0 && new Date() <= new Date(SALE.ends + "T23:59:59");
 }
 
+function onSale(p) {
+  return saleOn() && !(SALE.skip || []).includes(p.id);
+}
+
 function salePrice(p) {
   return Math.round(p.price * (100 - SALE.percent)) / 100;
 }
 
 function priceText(p) {
   if (!p.price) return '<span class="soon">Coming soon</span>';
-  if (!saleOn()) return money(p.price);
+  if (!onSale(p)) return money(p.price);
   return `<s class="was">${money(p.price)}</s> <span class="now">${money(salePrice(p))}</span>`;
 }
 
 function saleBanner() {
   if (!saleOn()) return "";
   const end = new Date(SALE.ends + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" });
-  return `<div class="sale">${esc(SALE.name)}: <b>${SALE.percent}% off everything</b> until ${esc(end)}</div>`;
+  return `<div class="sale">${esc(SALE.name)}: <b>${SALE.percent}% off</b> until ${esc(end)}</div>`;
 }
 
 // Everything a product page can show, in order: pictures, 3D view, wear looks, video.
@@ -110,7 +114,7 @@ function showItem() {
           <a href="item.html?id=${encodeURIComponent(x.id)}">
             <img src="assets/img/${esc(x.id)}.jpg" alt="" loading="lazy"><span>${esc(x.name)}</span>
           </a>`).join("")}</div>
-        <p class="note">Worth ${money(worth)} bought one by one: you save ${money(worth - p.price)}${saleOn() ? " before the sale" : ""}.</p>`;
+        <p class="note">Worth ${money(worth)} bought one by one: you save ${money(worth - p.price)}${onSale(p) ? " before the sale" : ""}.</p>`;
   const buy = p.buy
     ? `<a class="buy" href="${esc(p.buy)}" target="_blank" rel="noopener">Buy now</a>`
     : `<span class="buy off">Coming soon</span>`;
@@ -135,7 +139,7 @@ function showItem() {
         ${p.details.length ? `<h2>Features</h2><ul>${list(p.details)}</ul>` : ""}
         <h2>What you get</h2><ul>${list(p.files)}</ul>
         <div class="big-price">${priceText(p)}</div>
-        ${saleOn() ? `<div class="note">${esc(SALE.name)} price, ${SALE.percent}% off</div>` : ""}
+        ${onSale(p) ? `<div class="note">${esc(SALE.name)} price, ${SALE.percent}% off</div>` : ""}
         ${buy}
         <div class="note">Secure checkout and instant download through our store partner.</div>
       </div>
