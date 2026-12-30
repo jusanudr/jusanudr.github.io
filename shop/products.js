@@ -220,7 +220,7 @@ const VIDEOS = ["sentinel-tg1", "sentinel-sr6", "sentinel-sk9", "excavator", "fo
 // Buy buttons show only for the categories in SELLING; the rest say "Coming soon".
 // Make a category's products Visible in Payhip first, then add it here.
 // Categories: "bundles", "robots", "machines", "farm", "plants".
-const SELLING = ["plants", "robots", "farm"];
+const SELLING = ["plants", "robots", "farm", "machines"];
 const PAYHIP = {
   "sentinel-tg1": "https://payhip.com/b/FMHXb",
   "sentinel-sr6": "https://payhip.com/b/Jh9ml",
@@ -235,6 +235,26 @@ const PAYHIP = {
   "oyster-racks": "https://payhip.com/b/QURe4",
   "button-racks": "https://payhip.com/b/muHxg",
   "tomato-plant": "https://payhip.com/b/B2zy9",
+  "tower-garden": "https://payhip.com/b/VdF21",
+  "corn-beds": "https://payhip.com/b/g8Qc9",
+  "strawberry-tower": "https://payhip.com/b/WzLOa",
+  "pepper-tower": "https://payhip.com/b/BLYdE",
+  "cucumber-tower": "https://payhip.com/b/zQapi",
+  "blueberry-tower": "https://payhip.com/b/v3txj",
+  "bean-tower": "https://payhip.com/b/bxcas",
+  "wheel-loader": "https://payhip.com/b/92tfF",
+  "bulldozer": "https://payhip.com/b/MYnBj",
+  "backhoe-loader": "https://payhip.com/b/5IgFP",
+  "motor-grader": "https://payhip.com/b/9VBG5",
+  "excavator": "https://payhip.com/b/W8V1K",
+  "skid-steer": "https://payhip.com/b/YuIpn",
+  "road-roller": "https://payhip.com/b/LGDi5",
+  "dump-truck-adt": "https://payhip.com/b/eVJvT",
+  "telehandler": "https://payhip.com/b/6yREF",
+  "wheel-scraper": "https://payhip.com/b/JTNzP",
+  "asphalt-paver": "https://payhip.com/b/xYaWh",
+  "cold-planer": "https://payhip.com/b/JT8ex",
+  "forklift": "https://payhip.com/b/9J7nZ",
   "lettuce-plant": "https://payhip.com/b/4ypMm",
   "kale-plant": "https://payhip.com/b/gR6mF",
   "basil-plant": "https://payhip.com/b/iCxa9",
