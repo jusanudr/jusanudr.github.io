@@ -213,6 +213,8 @@ const PRODUCTS = [
     blurb: "An apple tree, from a seedling to a young tree in blossom to a full tree covered in red apples.", details: [PLANT_STAGES], files: GLB_PLANT_FILES },
   { id: "banana-plant", cat: "plants", view: "img", name: "Banana Plant (3 stages)",
     blurb: "A banana plant, from a young shoot to a tall plant with its flower to a full plant with a bunch of bananas.", details: [PLANT_STAGES], files: GLB_PLANT_FILES },
+  { id: "pumpkin-plant", cat: "plants", view: "img", name: "Pumpkin Plant (3 stages)",
+    blurb: "A pumpkin vine, from a small sprout to a flowering vine to a sprawling plant with big orange pumpkins.", details: [PLANT_STAGES], files: GLB_PLANT_FILES },
 ];
 
 // Products with a video (only videos with no outside brand names on them).
@@ -285,6 +287,7 @@ const PAYHIP = {
   "soybean-plant": "https://payhip.com/b/fVHhq",
   "pea-plant": "https://payhip.com/b/NYdyx",
   "peanut-plant": "https://payhip.com/b/ey3bH",
+  "pumpkin-plant": "https://payhip.com/b/BNkFs",
   "lemon-tree": "https://payhip.com/b/D2udj",
   "apple-tree": "https://payhip.com/b/Z6YDF",
   "banana-plant": "https://payhip.com/b/wxRuj",
