@@ -136,6 +136,8 @@ const PRODUCTS = [
     blurb: "Raised beds planted with corn.", details: [], files: FARM_FILES },
   { id: "pumpkin-beds", cat: "farm", view: "img", name: "Pumpkin Raised Beds",
     blurb: "Raised beds planted with 20 pumpkin vines, from sprouts to flowering vines to ripe orange pumpkins.", details: ["Sprout, half-grown and full stages"], files: FARM_FILES },
+  { id: "strawberry-beds", cat: "farm", view: "img", name: "Strawberry Raised Beds",
+    blurb: "Raised beds planted with 301 strawberry plants, from sprouts to flowering plants to plants full of ripe berries.", details: ["Sprout, half-grown and full stages"], files: FARM_FILES },
   { id: "sunflower-beds", cat: "farm", view: "img", name: "Sunflower Raised Beds",
     blurb: "Raised beds planted with 126 sunflowers, from sprouts to green buds to tall flowers in full bloom.", details: ["Sprout, half-grown and full stages"], files: FARM_FILES },
   { id: "strawberry-tower", cat: "farm", view: "img", name: "Strawberry Tower",
