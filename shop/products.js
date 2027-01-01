@@ -215,6 +215,8 @@ const PRODUCTS = [
     blurb: "A banana plant, from a young shoot to a tall plant with its flower to a full plant with a bunch of bananas.", details: [PLANT_STAGES], files: GLB_PLANT_FILES },
   { id: "pumpkin-plant", cat: "plants", view: "img", name: "Pumpkin Plant (3 stages)",
     blurb: "A pumpkin vine, from a small sprout to a flowering vine to a sprawling plant with big orange pumpkins.", details: [PLANT_STAGES], files: GLB_PLANT_FILES },
+  { id: "sunflower-plant", cat: "plants", view: "img", name: "Sunflower Plant (3 stages)",
+    blurb: "A tall sunflower, from a tiny sprout to a leafy stem with a green bud to a 1.5 m plant in full bloom.", details: [PLANT_STAGES], files: GLB_PLANT_FILES },
 ];
 
 // Products with a video (only videos with no outside brand names on them).
@@ -288,6 +290,7 @@ const PAYHIP = {
   "pea-plant": "https://payhip.com/b/NYdyx",
   "peanut-plant": "https://payhip.com/b/ey3bH",
   "pumpkin-plant": "https://payhip.com/b/BNkFs",
+  "sunflower-plant": "https://payhip.com/b/X8YRQ",
   "lemon-tree": "https://payhip.com/b/D2udj",
   "apple-tree": "https://payhip.com/b/Z6YDF",
   "banana-plant": "https://payhip.com/b/wxRuj",
